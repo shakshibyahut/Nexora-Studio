@@ -1,0 +1,59 @@
+/* Large Laptop */
+
+@media(max-width:1200px){
+
+.container{
+
+width:94%;
+
+}
+
+}
+
+/* Laptop */
+
+@media(max-width:992px){
+
+section{
+
+padding:90px 0;
+
+}
+
+}
+
+/* Tablet */
+
+@media(max-width:768px){
+
+section{
+
+padding:80px 0;
+
+}
+
+}
+
+/* Mobile */
+
+@media(max-width:576px){
+
+section{
+
+padding:70px 0;
+
+}
+
+}
+
+/* Small Mobile */
+
+@media(max-width:400px){
+
+.container{
+
+width:92%;
+
+}
+
+}

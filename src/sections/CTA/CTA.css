@@ -1,0 +1,218 @@
+/* ===========================
+            CTA
+=========================== */
+
+.cta{
+    padding:40px 0 70px;
+    background:#050816;
+    position:relative;
+}
+
+/* =========================== */
+
+.cta-box{
+
+    position:relative;
+
+    overflow:hidden;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    gap:50px;
+
+    width:100%;
+
+    padding:45px 55px;
+
+    border-radius:28px;
+
+    background:linear-gradient(
+        135deg,
+        rgba(108,99,255,.16),
+        rgba(255,255,255,.04)
+    );
+
+    border:1px solid rgba(255,255,255,.08);
+
+    backdrop-filter:blur(18px);
+
+}
+
+/* =========================== */
+/* Glow */
+
+.cta-box::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:380px;
+    height:380px;
+
+    background:#6C63FF;
+
+    filter:blur(170px);
+
+    opacity:.18;
+
+    right:-140px;
+    top:-120px;
+
+}
+
+/* =========================== */
+
+.cta-content{
+
+    flex:1;
+
+    max-width:700px;
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+.cta-content h2{
+
+    color:white;
+
+    font-size:52px;
+
+    line-height:1.08;
+
+    margin:14px 0;
+
+}
+
+.cta-content p{
+
+    color:#B0B8C5;
+
+    font-size:17px;
+
+    line-height:1.6;
+
+    max-width:600px;
+
+}
+
+/* =========================== */
+
+.cta-buttons{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+    flex-shrink:0;
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+.cta-buttons button{
+
+    white-space:nowrap;
+
+}
+
+/* ===========================
+        Responsive
+=========================== */
+
+@media(max-width:992px){
+
+.cta{
+
+padding:35px 0 60px;
+
+}
+
+.cta-box{
+
+flex-direction:column;
+
+text-align:center;
+
+padding:40px 30px;
+
+gap:30px;
+
+}
+
+.cta-content{
+
+max-width:100%;
+
+}
+
+.cta-content p{
+
+margin:auto;
+
+}
+
+.cta-buttons{
+
+justify-content:center;
+
+flex-wrap:wrap;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.cta{
+
+padding:30px 0 50px;
+
+}
+
+.cta-box{
+
+padding:30px 22px;
+
+border-radius:22px;
+
+}
+
+.cta-content h2{
+
+font-size:36px;
+
+}
+
+.cta-content p{
+
+font-size:16px;
+
+}
+
+.cta-buttons{
+
+flex-direction:column;
+
+width:100%;
+
+}
+
+.cta-buttons button{
+
+width:100%;
+
+justify-content:center;
+
+}
+
+}
